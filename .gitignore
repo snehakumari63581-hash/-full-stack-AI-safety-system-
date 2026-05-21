@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+
+# Environment
+.env
+*.env
+
+# AI models (large binary files — download separately)
+ai_engine/models/*.h5
+ai_engine/models/*.pt
+ai_engine/models/*.pth
+ai_engine/models/*.pb
+
+# Uploads & reports (user data)
+uploads/images/*
+uploads/videos/*
+reports/*.json
+!uploads/images/.gitkeep
+!uploads/videos/.gitkeep
+!reports/.gitkeep
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

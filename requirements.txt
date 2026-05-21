@@ -1,0 +1,27 @@
+# ── Web Framework ──────────────────────────────────────────────────
+fastapi==0.111.1
+uvicorn[standard]==0.30.3
+python-multipart==0.0.9
+pydantic==2.7.4
+pydantic-settings==2.3.4
+
+# ── Auth ───────────────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# ── AI / ML ────────────────────────────────────────────────────────
+tensorflow==2.16.1          # or tensorflow-cpu for CPU-only
+numpy==1.26.4
+Pillow==10.4.0
+
+# ── Video / Audio ──────────────────────────────────────────────────
+opencv-python-headless==4.10.0.84
+openai-whisper==20231117
+ffmpeg-python==0.2.0
+
+# ── Utilities ──────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Optional: MongoDB ──────────────────────────────────────────────
+# motor==3.4.0
+# pymongo==4.7.3
